@@ -1,0 +1,32 @@
+{
+  "wallpapers": [
+    {
+      "id": "nature_1",
+      "title_ar": "غابة ضبابية",
+      "title_en": "Misty Forest",
+      "category": "nature",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/nature/1.jpg"
+    },
+    {
+      "id": "anime_1",
+      "title_ar": "سماء الأنمي",
+      "title_en": "Anime Sky",
+      "category": "anime",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/anime/1.jpg"
+    },
+    {
+      "id": "space_1",
+      "title_ar": "مجرة زرقاء",
+      "title_en": "Blue Galaxy",
+      "category": "space",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/space/1.jpg"
+    },
+    {
+      "id": "ios_1",
+      "title_ar": "أسلوب iOS 26",
+      "title_en": "iOS 26 Glass",
+      "category": "ios",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/ios/1.jpg"
+    }
+  ]
+}

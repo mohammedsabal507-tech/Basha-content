@@ -1,3 +1,116 @@
 {
-  "wallpapers": []
+  "wallpapers": [
+    {
+      "order": 1,
+      "id": "wall_001",
+      "title_ar": "خلفية #1",
+      "title_en": "IMG 20261221 075452 124",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20261221_075452_124.JPG"
+    },
+    {
+      "order": 2,
+      "id": "wall_002",
+      "title_ar": "خلفية #2",
+      "title_en": "IMG 20261221 075452 179",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20261221_075452_179.JPG"
+    },
+    {
+      "order": 3,
+      "id": "wall_003",
+      "title_ar": "خلفية #3",
+      "title_en": "IMG 20260903 171555 228",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20260903_171555_228.JPG"
+    },
+    {
+      "order": 4,
+      "id": "wall_004",
+      "title_ar": "خلفية #4",
+      "title_en": "IMG 20260904 134723 337",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20260904_134723_337.JPG"
+    },
+    {
+      "order": 5,
+      "id": "wall_005",
+      "title_ar": "خلفية #5",
+      "title_en": "IMG 20261221 075452 400",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20261221_075452_400.JPG"
+    },
+    {
+      "order": 6,
+      "id": "wall_006",
+      "title_ar": "خلفية #6",
+      "title_en": "IMG 20260903 205102 420",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20260903_205102_420.JPG"
+    },
+    {
+      "order": 7,
+      "id": "wall_007",
+      "title_ar": "خلفية #7",
+      "title_en": "IMG 20260904 124621 425",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20260904_124621_425.JPG"
+    },
+    {
+      "order": 8,
+      "id": "wall_008",
+      "title_ar": "خلفية #8",
+      "title_en": "IMG 20260903 171555 426",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20260903_171555_426.JPG"
+    },
+    {
+      "order": 9,
+      "id": "wall_009",
+      "title_ar": "خلفية #9",
+      "title_en": "IMG 20260904 131550 435",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20260904_131550_435.JPEG"
+    },
+    {
+      "order": 10,
+      "id": "wall_010",
+      "title_ar": "خلفية #10",
+      "title_en": "IMG 20261221 075452 480",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20261221_075452_480.JPG"
+    },
+    {
+      "order": 11,
+      "id": "wall_011",
+      "title_ar": "خلفية #11",
+      "title_en": "IMG 20261221 075452 613",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20261221_075452_613.JPG"
+    },
+    {
+      "order": 12,
+      "id": "wall_012",
+      "title_ar": "خلفية #12",
+      "title_en": "IMG 20261221 075445 854",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20261221_075445_854.JPG"
+    },
+    {
+      "order": 13,
+      "id": "wall_013",
+      "title_ar": "خلفية #13",
+      "title_en": "IMG 20261221 075451 930",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20261221_075451_930.JPG"
+    },
+    {
+      "order": 14,
+      "id": "wall_014",
+      "title_ar": "خلفية #14",
+      "title_en": "IMG 20260903 171554 953",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20260903_171554_953.JPG"
+    },
+    {
+      "order": 15,
+      "id": "wall_015",
+      "title_ar": "خلفية #15",
+      "title_en": "IMG 20260903 205039 971",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/IMG_20260903_205039_971.JPG"
+    },
+    {
+      "order": 16,
+      "id": "wall_016",
+      "title_ar": "خلفية #16",
+      "title_en": "1000180002",
+      "url": "https://raw.githubusercontent.com/mohammedsabal507-tech/Basha-content/main/1000180002.jpg"
+    }
+  ]
 }

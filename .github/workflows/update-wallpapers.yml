@@ -1,0 +1,85 @@
+name: Update Wallpapers JSON
+
+on:
+  push:
+    branches: [ "main" ]
+    paths:
+      - "walls/**"
+      - "wallpapers/**"
+      - "**.jpg"
+      - "**.jpeg"
+      - "**.png"
+      - "**.webp"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate sequential wallpapers.json
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+
+          REPO_OWNER = os.environ["GITHUB_REPOSITORY"].split("/")[0]
+          REPO_NAME = os.environ["GITHUB_REPOSITORY"].split("/")[1]
+          BRANCH = "main"
+
+          exts = (".jpg", ".jpeg", ".png", ".webp")
+          files = []
+          for root, _, names in os.walk("."):
+              parts = set(root.replace("\\", "/").split("/"))
+              if ".git" in parts or ".github" in parts:
+                  continue
+              for fn in names:
+                  if fn.lower().endswith(exts):
+                      rel = os.path.normpath(os.path.join(root, fn)).replace("\\", "/")
+                      if rel.startswith("./"):
+                          rel = rel[2:]
+                      files.append(rel)
+
+          def sort_key(path):
+              base = os.path.splitext(os.path.basename(path))[0]
+              nums = re.findall(r"\d+", base)
+              if nums:
+                  return (0, int(nums[-1]), base.lower(), path.lower())
+              return (1, 0, base.lower(), path.lower())
+
+          files.sort(key=sort_key)
+
+          wallpapers = []
+          for idx, rel in enumerate(files, start=1):
+              base = os.path.splitext(os.path.basename(rel))[0]
+              clean_title = re.sub(r"[_-]+", " ", base).strip() or f"Wall {idx}"
+              raw_url = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/{BRANCH}/{rel}"
+              wallpapers.append({
+                  "order": idx,
+                  "id": f"wall_{idx:03d}",
+                  "title_ar": f"خلفية #{idx}",
+                  "title_en": clean_title,
+                  "url": raw_url
+              })
+
+          with open("wallpapers.json", "w", encoding="utf-8") as f:
+              json.dump({"wallpapers": wallpapers}, f, ensure_ascii=False, indent=2)
+
+          print(f"Generated wallpapers.json with {len(wallpapers)} items")
+          PY
+
+      - name: Commit wallpapers.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add wallpapers.json
+          if git diff --staged --quiet; then
+            echo "No changes to wallpapers.json"
+          else
+            git commit -m "chore: update sequential wallpapers.json"
+            git push
+          fi
